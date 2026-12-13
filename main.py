@@ -1,4 +1,4 @@
-"""Fridge-light 3 a.m. entry for the make.fun bounty."""
+"""Fridge-light 3 a.m. entry for the make.fun bounty (155 chars)."""
 
 import os
 
